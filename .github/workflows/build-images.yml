@@ -17,7 +17,7 @@ permissions:
 jobs:
   build-disk-image:
     name: build and sign ready-to-boot disk image
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     if: github.event_name != 'workflow_dispatch' || github.event.inputs.image == 'all' || github.event.inputs.image == 'arch'
     steps:
       - name: checkout
@@ -134,7 +134,7 @@ jobs:
 
   build-fedora-disk-image:
     name: build and sign ready-to-boot fedora disk image
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     if: github.event_name != 'workflow_dispatch' || github.event.inputs.image == 'all' || github.event.inputs.image == 'fedora'
     steps:
       - name: checkout
